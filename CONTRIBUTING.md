@@ -1,0 +1,1 @@
+Run npm install in both folders to start.
